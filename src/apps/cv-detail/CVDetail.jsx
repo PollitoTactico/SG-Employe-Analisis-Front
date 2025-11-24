@@ -33,7 +33,7 @@ import sentimentService from '../../services/sentimentService';
 import EmotionCard from '../../components/emotions/EmotionCard';
 import SentimentCard from '../../components/sentiments/SentimentCard';
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000/api';
+const API_URL = process.env.REACT_APP_API_BASE_URL || 'https://sg-agente-cvs.onrender.com/api';
 
 // Función para convertir timestamp a segundos
 const timeToSeconds = (timeStr) => {
